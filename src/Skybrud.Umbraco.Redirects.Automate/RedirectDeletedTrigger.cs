@@ -12,7 +12,7 @@ namespace Skybrud.Umbraco.Redirects.Automate;
 [Trigger("redirectDeleted", "Redirect Deleted")]
 public class RedirectDeletedTrigger : NotificationTriggerBase<RedirectDeletedSettings, RedirectDeletedOutput, RedirectDeletedNotification> {
 
-    public override string Description => "Fires when a redirect is saved";
+    public override string Description => "Fires when a redirect is deleted.";
 
     public override string Group => "Skybrud Redirects";
 

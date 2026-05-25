@@ -12,7 +12,7 @@ namespace Skybrud.Umbraco.Redirects.Automate;
 [Trigger("redirectAdded", "Redirect Added")]
 public class RedirectAddedTrigger : NotificationTriggerBase<RedirectAddedSettings, RedirectAddedOutput, RedirectAddedNotification> {
 
-    public override string Description => "Fires when a redirect is added";
+    public override string Description => "Fires when a redirect is added.";
 
     public override string Group => "Skybrud Redirects";
 

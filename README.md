@@ -40,11 +40,11 @@
 Version 17 of this package supports Umbraco version 17. The package is only available via [**NuGet**](https://www.nuget.org/packages/Skybrud.Umbraco.Redirects.Automate). To install the package, you can use either the .NET CLI:
 
 ```
-dotnet add package Skybrud.Umbraco.Redirects.Automate --version 17.0.0-alpha001
+dotnet add package Skybrud.Umbraco.Redirects.Automate --version 17.0.0
 ```
 
 or the NuGet Package Manager:
 
 ```
-Install-Package Skybrud.Umbraco.Redirects.Automate -Version 17.0.0-alpha001
+Install-Package Skybrud.Umbraco.Redirects.Automate -Version 17.0.0
 ```

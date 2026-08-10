@@ -52,9 +52,9 @@
 
   <!-- Include NuGet dependencies -->
   <ItemGroup>
-    <PackageReference Include="Skybrud.Umbraco.Redirects" Version="17.0.5" />
-    <PackageReference Include="Umbraco.Automate.Core" Version="0.1.0--preview.435.gd5582b6" />
-    <PackageReference Include="Umbraco.Automate" Version="0.1.0--preview.435.gd5582b6" />
+    <PackageReference Include="Skybrud.Umbraco.Redirects" Version="[17.0.5,17.999)" />
+    <PackageReference Include="Umbraco.Automate.Core" Version="[17.0.0,17.999)" />
+    <PackageReference Include="Umbraco.Automate" Version="[17.0.0,17.999)" />
   </ItemGroup>
 
   <!-- Include package icon for the NuGet package -->

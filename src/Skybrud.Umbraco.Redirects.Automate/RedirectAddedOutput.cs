@@ -1,6 +1,4 @@
-﻿using Skybrud.Umbraco.Redirects.Models;
-
-namespace Skybrud.Umbraco.Redirects.Automate;
+﻿namespace Skybrud.Umbraco.Redirects.Automate;
 
 /// <summary>
 /// Output for <see cref="RedirectAddedTrigger"/>.
@@ -10,6 +8,6 @@ public class RedirectAddedOutput {
     /// <summary>
     /// Gets the redirect that was added.
     /// </summary>
-    public required IRedirect Redirect { get; init; }
+    public required RedirectInfo Redirect { get; init; }
 
 }

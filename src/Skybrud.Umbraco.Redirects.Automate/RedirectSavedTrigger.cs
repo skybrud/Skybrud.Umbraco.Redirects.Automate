@@ -25,7 +25,7 @@ public class RedirectSavedTrigger : NotificationTriggerBase<RedirectSavedSetting
             TriggerAlias = Alias,
             InitiatorType = "system",
             Output = new RedirectSavedOutput {
-                Redirect = notification.Redirect
+                Redirect = RedirectInfo.FromRedirect(notification.Redirect)
             }
         };
     }

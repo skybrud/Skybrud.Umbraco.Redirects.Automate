@@ -25,7 +25,7 @@ public class RedirectDeletedTrigger : NotificationTriggerBase<RedirectDeletedSet
             TriggerAlias = Alias,
             InitiatorType = "system",
             Output = new RedirectDeletedOutput {
-                Redirect = notification.Redirect
+                Redirect = RedirectInfo.FromRedirect(notification.Redirect)
             }
         };
     }
